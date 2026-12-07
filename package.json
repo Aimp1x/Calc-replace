@@ -1,0 +1,31 @@
+{
+  "name": "calc-replace",
+  "displayName": "Calc Replace",
+  "description": "Вычисляет выделенное арифметическое выражение и заменяет его результатом.",
+  "version": "1.0.0",
+  "publisher": "Aimp1x",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "calcReplace.evaluate",
+        "title": "Вычислить выделенное выражение и заменить результатом",
+        "category": "Calc Replace"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "calcReplace.evaluate",
+        "key": "ctrl+alt+e",
+        "mac": "cmd+alt+e",
+        "when": "editorTextFocus && editorHasSelection && !editorReadonly"
+      }
+    ]
+  }
+}
